@@ -1,0 +1,4 @@
+method,correct,total
+Plain (No Context),0,8
+Prompt Engineering Only,0,8
+RAG (Keyword Top-2),8,8
