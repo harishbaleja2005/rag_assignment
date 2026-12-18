@@ -1,0 +1,9 @@
+question_id,question,paraphrased,gold_keyword,top_1_chunk_id,top_2_chunk_id,top_3_chunk_id,top_1_score,hit_top1,hit_top3
+Q1,What is the early-bird discount for the Target JEE/NEET Program?,False,"4,000",1,4,2,0.2731,1,1
+Q2,When does the Evening Batch run for Classes 11 and 12?,False,6:00 PM,3,1,5,0.3303,1,1
+Q3,What minimum attendance percentage is mandatory each quarter?,False,85 percent,5,1,8,0.1194,1,1
+Q4,When are the three grand mock examinations scheduled in 2027?,False,10 January 2027,6,7,5,0.1225,1,1
+Q5,How many days is the Diwali Vacation in November 2026?,False,6 November 2026,7,1,9,0.4093,1,1
+Q6,How can I get my money back if I cancel my admission within a week?,True,refund,3,4,6,0.0573,0,0
+Q7,Where can students ask questions and get personal mentoring help from faculty?,True,doubt,8,9,7,0.1425,0,1
+Q8,How much is the monthly instalment surcharge per month?,False,500,2,6,8,0.3074,1,1
