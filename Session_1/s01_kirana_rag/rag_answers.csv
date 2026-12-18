@@ -1,0 +1,9 @@
+question_id,question,expected_answer,retrieved_top_1,retrieved_top_2,model_answer
+Q1,What time does Shree Ganesh Kirana Mart close on Sundays?,6:30,"On Sundays, Shree Ganesh Kirana Mart closes early at 6:30 PM for stock restocking.",Shree Ganesh Kirana Mart is located near Patel Colony Circle in Porbandar.,6:30 PM
+Q2,What is the price in rupees of Basmati Rice (5 kg Royal bag)?,585,Basmati Rice (5 kg Royal bag) costs Rs 585 during the winter sale valid till 31 Dec 2026.,Toor Dal (1 kg unpolished pack) is sold at Rs 172 per kilogram.,585
+Q3,How much does Toor Dal (1 kg unpolished pack) cost in rupees?,172,Toor Dal (1 kg unpolished pack) is sold at Rs 172 per kilogram.,Kutch Organic Sugar (1 kg pack) costs Rs 48 per kilogram.,172
+Q4,What is the price in rupees of Sunflower Cooking Oil (1 L pouch)?,138,Sunflower Cooking Oil (1 L pouch) is priced at Rs 138 this week.,Toor Dal (1 kg unpolished pack) is sold at Rs 172 per kilogram.,138
+Q5,How much is the flat delivery charge in rupees for orders under Rs 450?,25,A flat Rs 25 delivery charge applies for small orders under Rs 450.,Home delivery is free for orders above Rs 450 within a 3 km radius.,25
+Q6,On which day of the week do senior citizen cardholders receive a 6% discount?,Wednesday,Senior citizen cardholders receive a 6% discount every Wednesday.,"On Sundays, Shree Ganesh Kirana Mart closes early at 6:30 PM for stock restocking.",Wednesday
+Q7,What is the price in rupees of the monthly dry-fruit combo box?,890,"Monthly dry-fruit combo box (almonds, cashews, raisins) is priced at Rs 890 until 30 Dec 2026.",Shree Ganesh Kirana Mart is located near Patel Colony Circle in Porbandar.,890
+Q8,How much does Kutch Organic Sugar (1 kg pack) cost in rupees?,48,Kutch Organic Sugar (1 kg pack) costs Rs 48 per kilogram.,Toor Dal (1 kg unpolished pack) is sold at Rs 172 per kilogram.,48
