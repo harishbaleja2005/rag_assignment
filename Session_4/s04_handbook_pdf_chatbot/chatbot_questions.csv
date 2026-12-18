@@ -1,0 +1,11 @@
+question_id,question,expected_keyword,answerable
+Q1,What is the early-bird discount for the Target JEE/NEET Program?,"Rs 4,000",True
+Q2,When does the Evening Batch run for Classes 11 and 12?,6:00 PM,True
+Q3,What minimum attendance percentage is mandatory each quarter?,85 percent,True
+Q4,When are the three grand mock exams scheduled?,10 January 2027,True
+Q5,When does the Diwali Vacation run in November 2026?,6 November 2026,True
+Q6,Within how many working days are approved refunds processed via NEFT?,14 working days,True
+Q7,When do the drop-in doubt desks operate in the Library Wing?,5:00 PM to 6:00 PM,True
+Q8,Does the coaching academy provide hostel accommodation for outstation students?,Not in the handbook.,False
+Q9,What is the monthly school bus transport fee per student?,Not in the handbook.,False
+Q10,Who is the current Prime Minister of Australia?,Not in the handbook.,False
