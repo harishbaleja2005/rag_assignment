@@ -1,0 +1,11 @@
+question_id,question,answer,source_pages,answerable,correct
+Q1,What is the early-bird discount for the Target JEE/NEET Program?,"Full payment before 10 June 2026 earns an early-bird discount of Rs 4,000 on the Target Program or Rs 2,500 on",1,True,1
+Q2,When does the Evening Batch run for Classes 11 and 12?,"The Afternoon Batch operates from 3:45 PM to 5:45 PM for Classes 9 and 10, followed by the Evening Batch from 6:00 PM to 8:30 PM for Classes 11 and 12.",1,True,1
+Q3,What minimum attendance percentage is mandatory each quarter?,Attendance Policy Every student must maintain at least 85 percent attendance across lectures each quarter.,1,True,1
+Q4,When are the three grand mock exams scheduled?,"Three grand mock exams run on 10 January 2027, 24 January 2027, and 7 February 2027.","1,2",True,1
+Q5,When does the Diwali Vacation run in November 2026?,"The Diwali Vacation runs 9 days from 6 November 2026 to 14 November 2026, resuming on 16 November 2026.","1,2",True,1
+Q6,Within how many working days are approved refunds processed via NEFT?,Approved refunds process via NEFT within 14 working days.,"1,2",True,1
+Q7,When do the drop-in doubt desks operate in the Library Wing?,"Doubt-Clearing Classes Drop-in doubt desks operate from 5:00 PM to 6:00 PM on Tuesdays, Thursdays, and Fridays in the Library Wing with Mathematics, Physics, and Chemistry mentors.",2,True,1
+Q8,Does the coaching academy provide hostel accommodation for outstation students?,Apex Horizon Coaching Academy — Student Handbook (2026-2027) 1.,"1,2",False,0
+Q9,What is the monthly school bus transport fee per student?,Not in the handbook.,None,False,1
+Q10,Who is the current Prime Minister of Australia?,Not in the handbook.,None,False,1
