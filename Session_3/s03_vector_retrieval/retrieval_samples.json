@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What is the early-bird discount for the Target JEE/NEET Program?",
+    "section_filter": null,
+    "results": [
+      {
+        "chunk_id": 1,
+        "section": "1. Fees and Payment Schedule",
+        "text": "Apex Horizon Coaching Academy offers two annual programs for the 2026-2027 academic session beginning 15 June 2026. The Foundation Track for Classes 9 and 10 costs Rs 42,000 per year, payable in two instalments of Rs 21,000 on 15 June 2026 and 15 November 2026. The Target JEE/NEET Program for Classes 11 and 12 costs Rs 78,000 annually, including printed modules and online test portal access. Full payment before 10 June 2026 earns an early-bird discount of Rs 4,000 on the Target Program or Rs 2,500 on the Foundation Track. A one-time registration fee of Rs 1,500 applies to all",
+        "distance": 1.2057
+      },
+      {
+        "chunk_id": 4,
+        "section": "2. Batch Timings",
+        "text": "in Room 204 and Room 205. Batch change requests must be submitted at least 7 days before the new month begins.",
+        "distance": 1.3735
+      },
+      {
+        "chunk_id": 2,
+        "section": "1. Fees and Payment Schedule",
+        "text": "the Target Program or Rs 2,500 on the Foundation Track. A one-time registration fee of Rs 1,500 applies to all new admissions. Monthly instalment plans add a Rs 500 surcharge per month, due by the 5th of each month. Late payments carry a fine of Rs 100 per day up to 10 days.",
+        "distance": 1.3935
+      }
+    ]
+  },
+  {
+    "question": "When does the Evening Batch run?",
+    "section_filter": null,
+    "results": [
+      {
+        "chunk_id": 3,
+        "section": "2. Batch Timings",
+        "text": "Classes run six days a week from Monday through Saturday across three shifts. The Morning Batch runs from 6:30 AM to 8:30 AM for Class 12 dropper students. The Afternoon Batch operates from 3:45 PM to 5:45 PM for Classes 9 and 10, followed by the Evening Batch from 6:00 PM to 8:30 PM for Classes 11 and 12. Each evening session has two 70-minute lectures with a 10-minute break. Saturday revision seminars meet from 9:00 AM to 12:30 PM in Room 204 and Room 205. Batch change requests must be submitted at least 7 days before the new month",
+        "distance": 1.2611
+      },
+      {
+        "chunk_id": 1,
+        "section": "1. Fees and Payment Schedule",
+        "text": "Apex Horizon Coaching Academy offers two annual programs for the 2026-2027 academic session beginning 15 June 2026. The Foundation Track for Classes 9 and 10 costs Rs 42,000 per year, payable in two instalments of Rs 21,000 on 15 June 2026 and 15 November 2026. The Target JEE/NEET Program for Classes 11 and 12 costs Rs 78,000 annually, including printed modules and online test portal access. Full payment before 10 June 2026 earns an early-bird discount of Rs 4,000 on the Target Program or Rs 2,500 on the Foundation Track. A one-time registration fee of Rs 1,500 applies to all",
+        "distance": 1.3744
+      },
+      {
+        "chunk_id": 4,
+        "section": "2. Batch Timings",
+        "text": "in Room 204 and Room 205. Batch change requests must be submitted at least 7 days before the new month begins.",
+        "distance": 1.3814
+      }
+    ]
+  },
+  {
+    "question": "When are the three grand mock exams?",
+    "section_filter": null,
+    "results": [
+      {
+        "chunk_id": 6,
+        "section": "4. Weekly and Monthly Tests",
+        "text": "Every Monday includes a 45-minute Weekly Concept Quiz worth 40 marks on the previous week's topics. On the last Sunday of each month from July 2026 to February 2027, students take a 3-hour Monthly Cumulative Test worth 300 marks. Answer keys post by 6:00 PM on test day, and graded papers with percentile ranks arrive within 5 working days. Three grand mock exams run on 10 January 2027, 24 January 2027, and 7 February 2027. Scoring above 90 percent on three consecutive monthly tests earns a Rs 2,000 book voucher. Unexcused missed tests incur a Rs 250 re-test fee.",
+        "distance": 1.3458
+      },
+      {
+        "chunk_id": 8,
+        "section": "6. Refund and Cancellation Rules",
+        "text": "Cancellations require a written application and original fee receipt at the front office. Withdrawals within 7 calendar days of the first attended class qualify for a full tuition refund after deducting the Rs 1,500 registration fee and Rs 500 handling charge. Cancellations between day 8 and day 30 receive a 50 percent tuition refund if printed modules are returned undamaged. After 30 calendar days, no tuition refund is granted; verified relocation cases may transfer a 12-month credit note to a sibling. Approved refunds process via NEFT within 14 working days.",
+        "distance": 1.3603
+      },
+      {
+        "chunk_id": 5,
+        "section": "3. Attendance Policy",
+        "text": "Every student must maintain at least 85 percent attendance across lectures each quarter. Biometric check-in opens 15 minutes before class and closes 10 minutes after the lecture starts. Arrivals after 10 minutes are marked absent for the first lecture. Automated SMS alerts notify parents within 20 minutes of an unapproved absence. Leave exceeding 3 consecutive days requires a parent letter or medical certificate. Students dropping below 75 percent quarterly attendance lose scholarship rebates and must attend a parent-teacher review.",
+        "distance": 1.3808
+      }
+    ]
+  },
+  {
+    "question": "How many working days for a refund?",
+    "section_filter": "6. Refund and Cancellation Rules",
+    "results": [
+      {
+        "chunk_id": 8,
+        "section": "6. Refund and Cancellation Rules",
+        "text": "Cancellations require a written application and original fee receipt at the front office. Withdrawals within 7 calendar days of the first attended class qualify for a full tuition refund after deducting the Rs 1,500 registration fee and Rs 500 handling charge. Cancellations between day 8 and day 30 receive a 50 percent tuition refund if printed modules are returned undamaged. After 30 calendar days, no tuition refund is granted; verified relocation cases may transfer a 12-month credit note to a sibling. Approved refunds process via NEFT within 14 working days.",
+        "distance": 1.2077
+      }
+    ]
+  },
+  {
+    "question": "When can students visit the drop-in doubt desk?",
+    "section_filter": "7. Doubt-Clearing Classes",
+    "results": [
+      {
+        "chunk_id": 9,
+        "section": "7. Doubt-Clearing Classes",
+        "text": "Drop-in doubt desks operate from 5:00 PM to 6:00 PM on Tuesdays, Thursdays, and Fridays in the Library Wing with Mathematics, Physics, and Chemistry mentors. Students can book a 20-minute one-on-one mentoring slot up to 24 hours ahead, capped at two slots per week. Before each Monthly Cumulative Test, a 2-hour marathon doubt session runs Saturday from 2:00 PM to 4:00 PM. Students should bring up to 5 specific questions per visit. Photos of tough problems submitted before 8:00 PM receive step-by-step hints by noon the next working day.",
+        "distance": 1.1692
+      }
+    ]
+  }
+]
