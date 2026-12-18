@@ -1,0 +1,9 @@
+question_id,question,expected_answer,model_answer
+Q1,What time does Shree Ganesh Kirana Mart close on Sundays?,6:30,Not sure
+Q2,What is the price in rupees of Basmati Rice (5 kg Royal bag)?,585,Not sure
+Q3,How much does Toor Dal (1 kg unpolished pack) cost in rupees?,172,Not sure
+Q4,What is the price in rupees of Sunflower Cooking Oil (1 L pouch)?,138,Not sure
+Q5,How much is the flat delivery charge in rupees for orders under Rs 450?,25,Not sure
+Q6,On which day of the week do senior citizen cardholders receive a 6% discount?,Wednesday,Not sure
+Q7,What is the price in rupees of the monthly dry-fruit combo box?,890,Not sure
+Q8,How much does Kutch Organic Sugar (1 kg pack) cost in rupees?,48,Not sure
