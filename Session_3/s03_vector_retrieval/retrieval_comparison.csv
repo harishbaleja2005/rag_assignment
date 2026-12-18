@@ -1,0 +1,4 @@
+method,hits_out_of_10,total_time_ms
+NumPy Dot Product,10,1.6753
+FAISS IndexFlatIP,10,1.4789
+ChromaDB Persistent,10,3.3594
